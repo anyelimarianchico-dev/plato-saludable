@@ -1,0 +1,103 @@
+﻿<!doctype html>
+<html lang="es">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Plato saludable</title>
+    <link rel="stylesheet" href="styles.css">
+  </head>
+  <body>
+    <main class="app-shell">
+      <section class="workspace" aria-label="Constructor de plato saludable">
+        <header class="topbar">
+          <div>
+            <p class="eyebrow">Alimentación sana</p>
+            <h1>Plato saludable</h1>
+          </div>
+          <div class="score" aria-label="Balance del plato">
+            <span id="scoreValue">92</span>
+            <small>balance</small>
+          </div>
+        </header>
+
+        <section class="board">
+          <article class="plate-panel">
+            <div class="plate-wrap" aria-label="Plato dividido en grupos de alimentos">
+              <div class="plate">
+                <button class="slice slice-veg is-active" data-target="verduras">
+                  <span>1/2</span>
+                  Verduras
+                </button>
+                <button class="slice slice-protein" data-target="proteinas">
+                  <span>1/4</span>
+                  Proteínas
+                </button>
+                <button class="slice slice-grain" data-target="carbohidratos">
+                  <span>1/4</span>
+                  Carbohidratos
+                </button>
+                <button class="center" data-target="agua">Agua</button>
+              </div>
+            </div>
+            <div class="legend" aria-label="Resumen del plato">
+              <span><b class="dot veg"></b>Verduras y frutas</span>
+              <span><b class="dot protein"></b>Proteínas</span>
+              <span><b class="dot grain"></b>Cereales y tuberculos</span>
+              <span><b class="dot water"></b>Agua</span>
+            </div>
+          </article>
+
+          <aside class="detail-panel" aria-live="polite">
+            <div class="detail-head">
+              <p id="detailKicker">Grupo principal</p>
+              <h2 id="detailTitle">Verduras y frutas</h2>
+            </div>
+            <p id="detailText">
+              Ocupan la mitad del plato. Aportan vitaminas, minerales, fibra y agua para fortalecer las defensas.
+            </p>
+            <div class="chips" id="detailChips">
+              <span>Brócoli</span>
+              <span>Tomate</span>
+              <span>Zanahoria</span>
+              <span>Manzana</span>
+            </div>
+          </aside>
+        </section>
+
+        <section class="planner" aria-label="Plan díario">
+          <article>
+            <h2>Menu sugerido</h2>
+            <div class="meal-grid">
+              <div>
+                <span>Desayuno</span>
+                <strong>Avena con fruta y leche</strong>
+              </div>
+              <div>
+                <span>Almuerzo</span>
+                <strong>Pollo, arroz integral y ensalada</strong>
+              </div>
+              <div>
+                <span>Cena</span>
+                <strong>Sopa de verduras con huevo</strong>
+              </div>
+            </div>
+          </article>
+
+          <article>
+            <h2>Actividad física</h2>
+            <div class="activity">
+              <label for="minutesRange">Minutos al día</label>
+              <div class="range-row">
+                <input id="minutesRange" type="range" min="10" max="60" step="5" value="30">
+                <output id="minutesOut" for="minutesRange">30 min</output>
+              </div>
+              <p id="activityText">Buen complemento: caminar, montar bicicleta o bailar durante 30 minutos.</p>
+            </div>
+          </article>
+        </section>
+      </section>
+    </main>
+    <script src="app.js"></script>
+  </body>
+</html>
+
